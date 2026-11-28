@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+node_modules/
+app/build/
+__pycache__/
+.DS_Store
+supabase/.temp/
+supabase/.branches/
