@@ -1,0 +1,15 @@
+name: Validate imported snapshot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: ${{ github.event.repository.private }}
+    runs-on: [self-hosted, linux, hf-trusted-ephemeral]
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node scripts/validate-snapshot.mjs
