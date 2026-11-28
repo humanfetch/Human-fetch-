@@ -1,0 +1,450 @@
+[
+  {
+    "id": "GBB-01",
+    "title": {
+      "en": "Drawbridge of Doubt",
+      "ar": "جسر الشك"
+    },
+    "art": "drawbridge.webp",
+    "accent": "#467780",
+    "refs": [
+      "CTIE-F001",
+      "CTIE-F002",
+      "CTIE-F003"
+    ],
+    "intro": {
+      "en": "ANNOUNCER: The biscuits are missing! By decree, nobody may cross until the crossing form has been stamped on the far side.\nDUCHESS: A perfectly reasonable regulation.\nMIPS: Except for the part where it is impossible.\nThe hero quietly inspects the gate.",
+      "ar": "المنادي: اختفى البسكويت! ممنوع العبور قبل ختم تصريح العبور في الجهة الأخرى.\nالدوقة: قانون منطقي تمامًا.\nميبس: باستثناء أنه مستحيل.\nيتفحص البطل البوابة بهدوء."
+    },
+    "clues": [
+      {
+        "id": "order",
+        "label": {
+          "en": "Crossing decree",
+          "ar": "مرسوم العبور"
+        },
+        "text": {
+          "en": "The ordinary bridge requires a far-side stamp. The decree does not apply to the clerk’s inspection hatch.",
+          "ar": "الجسر العادي يحتاج ختمًا من الجهة الأخرى. المرسوم لا ينطبق على شباك التفتيش."
+        },
+        "x": 38,
+        "y": 34
+      },
+      {
+        "id": "hatch",
+        "label": {
+          "en": "Clerk’s hatch",
+          "ar": "شباك الموظف"
+        },
+        "text": {
+          "en": "The hatch is an authorized paperwork route; a copy of the original invitation is accepted.",
+          "ar": "الشباك مسار رسمي للمستندات ويقبل نسخة من الدعوة الأصلية."
+        },
+        "x": 65,
+        "y": 57
+      },
+      {
+        "id": "notice",
+        "label": {
+          "en": "Emergency amendment",
+          "ar": "تعديل المرسوم"
+        },
+        "text": {
+          "en": "The clerk can amend contradictory regulations after comparing the invitation with the decree.",
+          "ar": "يمكن للموظف تعديل القواعد المتناقضة بعد مقارنة الدعوة بالمرسوم."
+        },
+        "x": 85,
+        "y": 34
+      }
+    ],
+    "puzzle": {
+      "en": "Compare the contradictory instructions. Choose a legitimate way to admit the party.",
+      "ar": "قارن التعليمات المتناقضة واختر مسارًا رسميًا للدخول."
+    },
+    "options": [
+      {
+        "id": "hatch",
+        "label": {
+          "en": "Present invitation at the hatch",
+          "ar": "قدّم الدعوة في الشباك"
+        },
+        "ok": true,
+        "reply": {
+          "en": "MIPS: A perfectly functioning hatch! Who could have predicted it? The clerk stamps the invitation.",
+          "ar": "ميبس: شباك يعمل بالفعل! يختم الموظف الدعوة."
+        },
+        "route": "hatch"
+      },
+      {
+        "id": "amend",
+        "label": {
+          "en": "Ask clerk to amend the decree",
+          "ar": "اطلب تعديل المرسوم"
+        },
+        "ok": true,
+        "reply": {
+          "en": "DUCHESS: An amendment? Very well. The clerk replaces the contradictory rule; the ordinary route opens.",
+          "ar": "الدوقة: تعديل؟ حسنًا. يستبدل الموظف القانون المتناقض ويفتح المسار العادي."
+        },
+        "route": "amend"
+      },
+      {
+        "id": "repeat",
+        "label": {
+          "en": "Demand the same stamp again",
+          "ar": "اطلب الختم نفسه مجددًا"
+        },
+        "ok": false,
+        "reply": {
+          "en": "ANNOUNCER: The stamp remains on the other side. Repetition has not changed geography. Try another solution.",
+          "ar": "المنادي: الختم ما زال في الجهة الأخرى. التكرار لم يغيّر الجغرافيا. جرّب حلًا آخر."
+        },
+        "route": ""
+      }
+    ],
+    "reward": {
+      "en": "Corrected Crossing Seal",
+      "ar": "ختم العبور المصحح"
+    },
+    "exit": {
+      "en": "The dispatch ledger reveals that the biscuits were sent to the Clockwork Tower for a timing inspection.",
+      "ar": "يكشف سجل الشحن أن البسكويت أُرسل إلى برج الساعة لفحص التوقيت."
+    }
+  },
+  {
+    "id": "GBB-02",
+    "title": {
+      "en": "Clockwork Tower",
+      "ar": "برج التروس"
+    },
+    "art": "tower.svg",
+    "accent": "#BA9352",
+    "refs": [
+      "CTIE-F004",
+      "CTIE-F005",
+      "CTIE-F006"
+    ],
+    "intro": {
+      "en": "MIPS: The tower rings a bell after every approved biscuit dispatch.\nANNOUNCER: It also rings before every approval. And sometimes at lunch.\nThe hero notices that the dispatch chute is stuck on the return route.",
+      "ar": "ميبس: يدق البرج الجرس بعد كل شحنة معتمدة.\nالمنادي: ويدق قبل الاعتماد أيضًا. وأحيانًا وقت الغداء.\nيلاحظ البطل أن مجرى الشحن عالق على مسار الإرجاع."
+    },
+    "clues": [
+      {
+        "id": "diagram",
+        "label": {
+          "en": "Routing diagram",
+          "ar": "مخطط المسار"
+        },
+        "text": {
+          "en": "Three selectors are labeled Archive, Return, Forward. Only Forward delivers to the archive corridor.",
+          "ar": "ثلاثة أوضاع: الأرشيف، الإرجاع، الأمام. الأمام وحده يصل إلى ممر الأرشيف."
+        },
+        "x": 50,
+        "y": 27
+      },
+      {
+        "id": "receipt",
+        "label": {
+          "en": "Dispatch receipt",
+          "ar": "إيصال الشحنة"
+        },
+        "text": {
+          "en": "The receipt is valid; it only needs a working delivery route.",
+          "ar": "الإيصال صالح ويحتاج فقط مسار توصيل يعمل."
+        },
+        "x": 20,
+        "y": 60
+      },
+      {
+        "id": "manual",
+        "label": {
+          "en": "Manual dispatch slot",
+          "ar": "فتحة الشحن اليدوي"
+        },
+        "text": {
+          "en": "A clerk may deliver the receipt and crate manually if the machine is unnecessary.",
+          "ar": "يمكن للموظف نقل الإيصال والصندوق يدويًا إذا لم تكن الآلة ضرورية."
+        },
+        "x": 80,
+        "y": 60
+      }
+    ],
+    "puzzle": {
+      "en": "Rotate the fictional selector to Forward, or use the authorized manual dispatch route.",
+      "ar": "أدر مؤشر الآلة الخيالية إلى الأمام أو استخدم مسار الشحن اليدوي المعتمد."
+    },
+    "options": [
+      {
+        "id": "forward",
+        "label": {
+          "en": "Send via selected route",
+          "ar": "أرسل عبر المسار المحدد"
+        },
+        "ok": true,
+        "reply": {
+          "en": "MIPS: One useful gear among thirty-seven. The chute opens.",
+          "ar": "ميبس: ترس واحد مفيد وسط سبعة وثلاثين! يفتح المجرى."
+        },
+        "route": "forward"
+      },
+      {
+        "id": "manual",
+        "label": {
+          "en": "Use the manual dispatch slot",
+          "ar": "استخدم فتحة الشحن اليدوي"
+        },
+        "ok": true,
+        "reply": {
+          "en": "DUCHESS: A clerk and a receipt. Revolutionary.",
+          "ar": "الدوقة: موظف وإيصال. اختراع ثوري."
+        },
+        "route": "manual"
+      },
+      {
+        "id": "ring",
+        "label": {
+          "en": "Ring the bell again",
+          "ar": "دق الجرس مجددًا"
+        },
+        "ok": false,
+        "reply": {
+          "en": "ANNOUNCER: Another splendid bell. Not a single dispatched crate.",
+          "ar": "المنادي: جرس رائع آخر، ولم يُرسل أي صندوق."
+        },
+        "route": ""
+      }
+    ],
+    "reward": {
+      "en": "Clockwork Dispatch Token",
+      "ar": "رمز شحن التروس"
+    },
+    "exit": {
+      "en": "The crate’s receipt points toward the Mirror Maze, where duplicate labels are confusing the archive.",
+      "ar": "يشير إيصال الصندوق إلى متاهة المرايا حيث تربك الملصقات المكررة الأرشيف."
+    }
+  },
+  {
+    "id": "GBB-03",
+    "title": {
+      "en": "Mirror Maze",
+      "ar": "متاهة المرايا"
+    },
+    "art": "maze.svg",
+    "accent": "#665779",
+    "refs": [
+      "CTIE-F007",
+      "CTIE-F008"
+    ],
+    "intro": {
+      "en": "DUCHESS: Follow the sign marked Treasury.\nMIPS: There are three. One is reflected, one is obsolete, and one is actually a route.\nThe hero notices an original copper dispatch plate.",
+      "ar": "الدوقة: اتبع لافتة الخزانة.\nميبس: هناك ثلاث لافتات. واحدة انعكاس، والثانية قديمة، والثالثة مسار حقيقي.\nيلاحظ البطل لوحة الشحن النحاسية الأصلية."
+    },
+    "clues": [
+      {
+        "id": "plate",
+        "label": {
+          "en": "Original copper plate",
+          "ar": "اللوحة النحاسية الأصلية"
+        },
+        "text": {
+          "en": "Original dispatch plate: corridor B. The mirror copies the plate, but cannot change its letter.",
+          "ar": "لوحة الشحن الأصلية: الممر ب. المرآة تنسخ اللوحة ولا تغيّر حرفها."
+        },
+        "x": 26,
+        "y": 42
+      },
+      {
+        "id": "old",
+        "label": {
+          "en": "Obsolete sign",
+          "ar": "لافتة قديمة"
+        },
+        "text": {
+          "en": "Corridor A was retired. Its old Treasury sign was never removed.",
+          "ar": "أُلغي الممر أ، لكن لافتة الخزانة القديمة لم تُزل."
+        },
+        "x": 8,
+        "y": 63
+      },
+      {
+        "id": "clerk",
+        "label": {
+          "en": "Archive directory",
+          "ar": "دليل الأرشيف"
+        },
+        "text": {
+          "en": "The archive directory offers an authorized staffed bypass to the same treasury.",
+          "ar": "يتيح دليل الأرشيف مسارًا بديلًا معتمدًا عبر الموظف إلى الخزانة."
+        },
+        "x": 79,
+        "y": 42
+      }
+    ],
+    "puzzle": {
+      "en": "Choose a route supported by the original evidence, rather than a reflected or obsolete label.",
+      "ar": "اختر مسارًا تؤيده الأدلة الأصلية بدلًا من انعكاس أو لافتة قديمة."
+    },
+    "options": [
+      {
+        "id": "b",
+        "label": {
+          "en": "Follow corridor B",
+          "ar": "اتبع الممر ب"
+        },
+        "ok": true,
+        "reply": {
+          "en": "The hero follows the original plate. MIPS: Finally, a sign that agrees with itself.",
+          "ar": "يتبع البطل اللوحة الأصلية. ميبس: أخيرًا لافتة تتفق مع نفسها."
+        },
+        "route": "b"
+      },
+      {
+        "id": "directory",
+        "label": {
+          "en": "Use the staffed archive bypass",
+          "ar": "استخدم المسار البديل عبر الموظف"
+        },
+        "ok": true,
+        "reply": {
+          "en": "The clerk escorts the party. DUCHESS: Asking for directions. How unconventional.",
+          "ar": "يرافق الموظف المجموعة. الدوقة: سؤال عن الطريق، كم هو غير تقليدي."
+        },
+        "route": "directory"
+      },
+      {
+        "id": "a",
+        "label": {
+          "en": "Follow the old Treasury sign A",
+          "ar": "اتبع لافتة الخزانة القديمة أ"
+        },
+        "ok": false,
+        "reply": {
+          "en": "The obsolete corridor ends at a dusty filing cabinet. Return and reconsider the evidence.",
+          "ar": "ينتهي الممر القديم عند خزانة ملفات مغبرة. عُد وراجع الأدلة."
+        },
+        "route": ""
+      }
+    ],
+    "reward": {
+      "en": "Archive Clarity Lens",
+      "ar": "عدسة وضوح الأرشيف"
+    },
+    "exit": {
+      "en": "The original plate leads to a locked treasury with a ledger of repeated redirects.",
+      "ar": "تقود اللوحة الأصلية إلى خزانة مغلقة وسجل لإعادة توجيه الشحنات."
+    }
+  },
+  {
+    "id": "GBB-04",
+    "title": {
+      "en": "Royal Biscuit Treasury",
+      "ar": "خزانة البسكويت الملكية"
+    },
+    "art": "treasury.svg",
+    "accent": "#7D354D",
+    "refs": [
+      "CTIE-F009",
+      "CTIE-F010",
+      "CTIE-F011",
+      "CTIE-F012"
+    ],
+    "intro": {
+      "en": "ANNOUNCER: At last, we shall identify the biscuit thief!\nThe hero looks at an unopened crate. The ledger says it was redirected six times.\nMIPS: I have a terrible suspicion that the thief is a filing system.",
+      "ar": "المنادي: أخيرًا سنعرف سارق البسكويت!\nينظر البطل إلى صندوق لم يُفتح. السجل يقول إنه أُعيد توجيهه ست مرات.\nميبس: لدي شك مريع بأن السارق هو نظام الملفات."
+    },
+    "clues": [
+      {
+        "id": "ledger",
+        "label": {
+          "en": "Treasury ledger",
+          "ar": "سجل الخزانة"
+        },
+        "text": {
+          "en": "No theft is recorded. The same crate was sent from gate to tower to archive and back for another stamp.",
+          "ar": "لا توجد سرقة مسجلة. الصندوق نفسه انتقل من البوابة إلى البرج إلى الأرشيف ثم عاد لختم آخر."
+        },
+        "x": 19,
+        "y": 42
+      },
+      {
+        "id": "crate",
+        "label": {
+          "en": "Unopened biscuit crate",
+          "ar": "صندوق البسكويت المغلق"
+        },
+        "text": {
+          "en": "The seal matches the original dispatch receipt; the biscuits never left the crate.",
+          "ar": "الختم يطابق إيصال الشحن الأصلي؛ البسكويت لم يغادر الصندوق."
+        },
+        "x": 50,
+        "y": 77
+      },
+      {
+        "id": "charter",
+        "label": {
+          "en": "Original Guild charter",
+          "ar": "ميثاق النقابة الأصلي"
+        },
+        "text": {
+          "en": "The apprentice is the human. The Guild teaches the human to observe, communicate and adapt.",
+          "ar": "المتدرّب هو الإنسان. النقابة تعلّمه الملاحظة والتواصل والتكيّف."
+        },
+        "x": 81,
+        "y": 42
+      }
+    ],
+    "puzzle": {
+      "en": "Reconcile the evidence. Restore the delivery procedure without blaming the companion.",
+      "ar": "وفّق بين الأدلة وأصلح إجراءات التسليم دون لوم الرفيق."
+    },
+    "options": [
+      {
+        "id": "simplify",
+        "label": {
+          "en": "Replace redundant approvals with one receipt",
+          "ar": "استبدل الاعتمادات الزائدة بإيصال واحد"
+        },
+        "ok": true,
+        "reply": {
+          "en": "DUCHESS: We have been training the wrong end of the lead. The paperwork is corrected.",
+          "ar": "الدوقة: كنا ندرّب الطرف الخطأ من المقود. صُححت الإجراءات."
+        },
+        "route": "simplify"
+      },
+      {
+        "id": "charter",
+        "label": {
+          "en": "Restore the charter and assign one accountable clerk",
+          "ar": "استعد الميثاق وعيّن موظفًا مسؤولًا واحدًا"
+        },
+        "ok": true,
+        "reply": {
+          "en": "MIPS: A human with a responsibility. The machine is officially retired.",
+          "ar": "ميبس: إنسان يتحمل المسؤولية. تقاعدت الآلة رسميًا."
+        },
+        "route": "charter"
+      },
+      {
+        "id": "blame",
+        "label": {
+          "en": "Blame the dog without evidence",
+          "ar": "اتّهم الكلب دون دليل"
+        },
+        "ok": false,
+        "reply": {
+          "en": "The hero points to the intact seal. The evidence does not support that conclusion.",
+          "ar": "يشير البطل إلى الختم السليم. الأدلة لا تؤيد هذا الاستنتاج."
+        },
+        "route": ""
+      }
+    ],
+    "reward": {
+      "en": "Apprentice Guild Seal",
+      "ar": "ختم المتدرّب في النقابة"
+    },
+    "exit": {
+      "en": "The ceremonial biscuits are recovered. ANNOUNCER: The human is hereby recruited as the apprentice! DUCHESS: We have considerable work to do. The hero settles beside the original invitation.",
+      "ar": "تم العثور على البسكويت الاحتفالي. المنادي: يُعلن قبول الإنسان متدرّبًا! الدوقة: أمامنا عمل كثير. يستريح البطل بجوار الدعوة الأصلية."
+    }
+  }
+]

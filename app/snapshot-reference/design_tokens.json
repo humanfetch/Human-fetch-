@@ -1,0 +1,98 @@
+{
+  "edition": "HF-VAB v1.0",
+  "status": "design_baseline_candidate",
+  "color": {
+    "royal_ink": "#252936",
+    "old_parchment": "#F1E5CB",
+    "duchess_burgundy": "#7D354D",
+    "antique_gold": "#BA9352",
+    "guild_green": "#46695B",
+    "clockwork_teal": "#467780",
+    "mips_orange": "#D08645",
+    "twilight_violet": "#665779",
+    "royal_blue_candidate": "#354D78",
+    "curiosity_yellow_candidate": "#D8B65A",
+    "copper_candidate": "#B37750",
+    "white": "#FFFFFF",
+    "safety_text": "#7D354D",
+    "focus_dark": "#252936",
+    "focus_light": "#F1E5CB"
+  },
+  "typography": {
+    "display_candidate": "Fraunces",
+    "body_candidate": "Atkinson Hyperlegible",
+    "arabic_candidate": "Noto Sans Arabic",
+    "fallback_display": "Georgia",
+    "fallback_body": "system-ui",
+    "font_licenses_verified": false,
+    "css_px": {
+      "display": 36,
+      "h1": 28,
+      "h2": 22,
+      "body": 17,
+      "small": 14,
+      "practice": 20
+    },
+    "line_height": {
+      "body": 1.55,
+      "arabic": 1.7
+    }
+  },
+  "spacing_css_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "targets": {
+    "min_css_px": 48,
+    "practice_min_css_px": 56,
+    "focus_outline_px": 3
+  },
+  "motion_ms": {
+    "feedback": [
+      100,
+      200
+    ],
+    "prop": [
+      250,
+      700
+    ],
+    "gesture": [
+      500,
+      2000
+    ],
+    "idle": [
+      3000,
+      8000
+    ],
+    "reaction": [
+      1000,
+      3000
+    ],
+    "transition": [
+      1000,
+      3000
+    ],
+    "cinematic": [
+      8000,
+      25000
+    ]
+  },
+  "budgets_proposed": {
+    "initial_shell_transfer_mb": 3,
+    "first_chapter_transfer_mb": 15,
+    "scene_texture_resident_mb": 96,
+    "atlas_dimension_max": 2048,
+    "fps_target": 60,
+    "fps_floor_p95_frame_ms": 33.3,
+    "texture_atlas_padding_px": 2,
+    "hero_custom_presets": 12,
+    "cosmetics": 24
+  },
+  "notes": "budgets are initial QA targets, not observed metrics; WCAG 2.2 AA target; no font files included"
+}
