@@ -1,0 +1,52 @@
+route_id,master_name,foundation_status,actual_behavior
+O01,Welcome,NOT_IMPLEMENTED,No active route
+O02,Language,NOT_IMPLEMENTED,No active route
+O03,Account,NOT_IMPLEMENTED,No active route
+O04,Household,NOT_IMPLEMENTED,No active route
+O05,Dog name and age,NOT_IMPLEMENTED,No active route
+O06,Breed selection,NOT_IMPLEMENTED,No active route
+O07,Custom creator,NOT_IMPLEMENTED,No active route
+O08,Hero reveal,NOT_IMPLEMENTED,No active route
+O09,Goals,NOT_IMPLEMENTED,No active route
+O10,Rewards,NOT_IMPLEMENTED,No active route
+O11,Baseline,NOT_IMPLEMENTED,No active route
+O12,Invitation,NOT_IMPLEMENTED,No active route
+H01,Guildhouse,AVAILABLE_LOCAL_ADAPTER,Guildhouse
+H02,Mission board,AVAILABLE_LOCAL_ADAPTER,Chapter list alias
+A01,Atlas,AVAILABLE_LOCAL_ADAPTER,Eight-world atlas
+A02,World intro,NOT_IMPLEMENTED,No active route
+A03,Chapters,AVAILABLE_LOCAL_ADAPTER,Chapter list
+A04,Scene,AVAILABLE_LOCAL_ADAPTER,Four-chapter scene/puzzle adapter
+A05,Dialogue,NOT_IMPLEMENTED,No active route
+A06,Puzzle,NOT_IMPLEMENTED,No active route
+A07,Resolution,NOT_IMPLEMENTED,No active route
+T01,Briefing,NOT_IMPLEMENTED,No active route
+T02,Demo,NOT_IMPLEMENTED,No active route
+T03,Preparation,NOT_IMPLEMENTED,No active route
+T04,Welfare,NOT_IMPLEMENTED,No active route
+T05,Practice,NOT_IMPLEMENTED,No active route
+T06,Outcome,NOT_IMPLEMENTED,No active route
+T07,Adaptive coaching,NOT_IMPLEMENTED,No active route
+T08,Summary,NOT_IMPLEMENTED,No active route
+T09,Stop/support,AVAILABLE_LOCAL_ADAPTER,Blocked practice status / support
+L01,Library,AVAILABLE_LOCAL_ADAPTER,Read-only curriculum inventory
+L02,Skill detail,AVAILABLE_LOCAL_ADAPTER,Read-only skill metadata and publication status
+L03,Quick practice,NOT_IMPLEMENTED,No active route
+J01,Journey,AVAILABLE_LOCAL_ADAPTER,Local journey summary and notes
+J02,History,NOT_IMPLEMENTED,No active route
+J03,Passport,NOT_IMPLEMENTED,No active route
+J04,Journal,AVAILABLE_LOCAL_ADAPTER,Local personal notes
+J05,Scrapbook,NOT_IMPLEMENTED,No active route
+D01,Hero studio,AVAILABLE_LOCAL_ADAPTER,Appearance editor
+D02,Wardrobe,AVAILABLE_LOCAL_ADAPTER,Preview wardrobe
+D03,Collections,AVAILABLE_LOCAL_ADAPTER,Fictional story collection
+D04,Dog profiles,AVAILABLE_LOCAL_ADAPTER,Local dog profiles
+E01,Academy,AVAILABLE_LOCAL_ADAPTER,Academy status; no assessment
+E02,Knowledge,NOT_IMPLEMENTED,No active route
+E03,Body language lab,NOT_IMPLEMENTED,No active route
+S01,Settings,AVAILABLE_LOCAL_ADAPTER,Local settings / data operations
+S02,Accessibility,NOT_IMPLEMENTED,No active route
+S03,Privacy,AVAILABLE_LOCAL_ADAPTER,Privacy disclosure / local data operations
+S04,Help,AVAILABLE_LOCAL_ADAPTER,General safety signposting
+S05,Professional guidance,AVAILABLE_LOCAL_ADAPTER,Professional guidance signposting
+S06,Membership,NOT_IMPLEMENTED,No active route
