@@ -1,0 +1,23 @@
+:root {
+  --hf-royal-ink: #252936;
+  --hf-old-parchment: #F1E5CB;
+  --hf-duchess-burgundy: #7D354D;
+  --hf-antique-gold: #BA9352;
+  --hf-guild-green: #46695B;
+  --hf-clockwork-teal: #467780;
+  --hf-mips-orange: #D08645;
+  --hf-twilight-violet: #665779;
+  --hf-royal-blue-candidate: #354D78;
+  --hf-curiosity-yellow-candidate: #D8B65A;
+  --hf-copper-candidate: #B37750;
+  --hf-white: #FFFFFF;
+  --hf-safety-text: #7D354D;
+  --hf-focus-dark: #252936;
+  --hf-focus-light: #F1E5CB;
+  --hf-hit-min: 48px;
+  --hf-practice-hit-min: 56px;
+  --hf-body-size: 17px;
+  --hf-body-leading: 1.55;
+}
+[dir="rtl"] { --hf-body-leading: 1.7; }
+@media (prefers-reduced-motion: reduce) { :root { --hf-motion-scale: 0; } }
