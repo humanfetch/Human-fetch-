@@ -1,0 +1,34 @@
+name: 08.02C staging Auth and REST validation
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_disposable:
+        description: 'Type HUMAN_FETCH_ISOLATED_STAGING to authorize synthetic test writes'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: hf-staging-security
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: ${{ github.event.repository.private && github.ref == 'refs/heads/staging' && inputs.confirm_disposable == 'HUMAN_FETCH_ISOLATED_STAGING' }}
+    runs-on: [self-hosted, linux, hf-trusted-ephemeral]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node scripts/validate-snapshot.mjs
+      - name: Execute staging Auth and REST checks
+        env:
+          HF_CONFIRM_DISPOSABLE: HUMAN_FETCH_ISOLATED_STAGING
+          HF_STAGE_REF: ${{ secrets.HF_STAGE_REF }}
+          HF_APPROVED_STAGE_REF: ${{ vars.HF_APPROVED_STAGE_REF }}
+          HF_PUBLISHABLE_KEY: ${{ secrets.HF_PUBLISHABLE_KEY }}
+          HF_A_EMAIL: ${{ secrets.HF_A_EMAIL }}
+          HF_A_PASSWORD: ${{ secrets.HF_A_PASSWORD }}
+          HF_B_EMAIL: ${{ secrets.HF_B_EMAIL }}
+          HF_B_PASSWORD: ${{ secrets.HF_B_PASSWORD }}
+        run: node tests/live-security.mjs
